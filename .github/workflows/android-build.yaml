@@ -65,6 +65,6 @@ jobs:
         uses: actions/upload-artifact@v4
         with:
           name: android-debug-apk
-          path: ${{ inputs.working_directory }}/android/app/build/outputs/apk/debug/app-release.apk
+          path: ${{ inputs.working_directory }}/android/app/build/outputs/apk/release/app-release.apk
           if-no-files-found: error
           retention-days: 7
